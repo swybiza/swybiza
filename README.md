@@ -42,4 +42,4 @@ A quadcopter designed and built from scratch for full manual (Acro) flight.
 
 ---
 
-📫 **Contact:** <!-- Add your LinkedIn and email here -->
+📫 **Contact:** [roncohen200@gmail.com](mailto:roncohen200@gmail.com)
